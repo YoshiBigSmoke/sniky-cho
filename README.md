@@ -94,3 +94,9 @@ monitor mode       → raw 802.11 via iw, NetworkManager temporarily paused
 
 For use on networks you own or have explicit written permission to test.  
 Passive listening on your own network is generally legal; verify local regulations before use on any shared or public network.
+
+---
+
+## License
+
+[MIT](LICENSE)
