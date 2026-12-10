@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# sniky-cho — silent network reconnaissance
+# sniky-cho — passive network reconnaissance
 
 # ─── purple minimalist palette ───────────────────────────────────────────────
 PU='\033[1;35m'   # bright purple   (primary accent)
@@ -72,8 +72,8 @@ banner() {
     echo ""
     echo -e "  ${PU}◈  sniky-cho${N}"
     echo -e "  ${DI}────────────────────────────────────────────────────────${N}"
-    echo -e "  ${DI}silent network reconnaissance tool${N}"
-    echo -e "  ${DI}passive + semi-passive · leaves no trace on the network${N}"
+    echo -e "  ${DI}passive network reconnaissance tool${N}"
+    echo -e "  ${DI}passive + semi-passive · most modules send zero packets${N}"
     echo ""
     echo -e "  ${DI}────────────────────────────────────────────────────────${N}"
     echo -e "  ${CY}→${N}  ${WH}Alfa adapter${N}  ${DI}(AWUS036ACH / MT7610U / RTL8812AU)${N}"

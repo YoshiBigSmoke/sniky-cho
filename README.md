@@ -1,6 +1,8 @@
 # sniky-cho
 
-> Silent network reconnaissance TUI — passive + semi-passive, leaves no trace.
+> Passive network reconnaissance TUI for your own network. It listens first: most modules send zero packets.
+
+**A study project.** I built it to learn what a network reveals to a device that only listens: ARP, mDNS, Wi-Fi beacons, 802.11 frames. It is not a professional tool. Use it only on networks you own or have permission to test.
 
 A terminal-based network recon tool written in Bash. Designed for passive information gathering on your own local network. Most modules send **zero packets** — your machine listens, it does not talk.
 
